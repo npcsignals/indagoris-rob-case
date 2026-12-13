@@ -1,0 +1,16 @@
+id,status,statement,sources
+CL-001,CONFIRMED,"Five successful, directly signed type 2 transactions by A over 102 seconds.",S02
+CL-002,CONFIRMED,"USDG has 6 decimals and The Index 18, with on-chain symbol Index. Both approvals set the same spender.",S02; S03
+CL-003,CONFIRMED,Both OKX swaps succeeded and credited A 2317414401147629009 wei net of router commissions.,S02; S03; S09
+CL-004,CONFIRMED,"TX-005 transferred 2391722718212849593 wei to C via an empty-calldata type 2 transaction, using 21000 gas.",S02
+CL-005,CONFIRMED,An older EIP-7702 delegation predates the incident. Its role in the five incident transactions was not established.,S02; S10
+CL-006,SUPPORTED,Bitget service order connects the Robinhood source and sweep to an on-chain Tron payout with matching order ID.,S02; S04; S05
+CL-007,CONFIRMED,Tron receipt pays 12793286759 SUN to D. Same 20-byte identifier as C.,S05
+CL-008,CONFIRMED,The parallel Base transfer was 77444265 minimum USDC units from A to E.,S06
+CL-009,CONFIRMED,The traced TRX and USDC remain fully accounted for at D and E. C has the same 705254352849593 wei residue.,S02; S05; S06; S11
+CL-010,CONFIRMED,Four historical TRX orders match the order ID and exact destination transfers.,S05; S07
+CL-011,SUPPORTED,"Two historical USDT order links match timing, amount and published bridge payer. The order reference does not occur in their payout receipts.",S04; S05; S07
+CL-012,CONFIRMED,F funded all six orders. Upstream receipts show recurrent transferFrom senders and one shared historical relay with the incident USDG sweep.,S02; S07
+CL-013,CONFIRMED,Historical D balance can contain 0–488752232 SUN from the four past payouts and 0 USDT from the two matched historical credits.,S05; S07; S11
+CL-014,CONFIRMED,Estimated transfer value was USD 3502.25 at the 11:31 ETH/USD candle close.,S02; S08
+CL-015,UNRESOLVED,"Reported total loss, consent, mechanism of signature acquisition, common control, and an independent recurrence of the full sequence.",S01; S02; S06; S07

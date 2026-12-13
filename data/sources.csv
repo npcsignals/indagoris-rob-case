@@ -1,0 +1,12 @@
+id,name,url
+S01,"Reported account statement, summarized in the reports (13 December 2026)",
+S02,"Robinhood RPC, re-queried envelopes and receipts",https://rpc.mainnet.chain.robinhood.com
+S03,Approval token metadata and router ABI,https://web3.okx.com/onchainos/dev-docs/trade/dex-smart-contract
+S04,Bitget Wallet order and bridge addresses,https://web3.bitget.com/explorer/cf1c8db06f864717a2c4db3af1e149b8
+S05,TronGrid mainnet and settled payout,https://api.trongrid.io
+S06,Base RPC and USDC log history,https://base-rpc.publicnode.com
+S07,Historical bridge and funding primary records,https://web3.bitget.com/explorer
+S08,Historical value reference,https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-12-12T11%3A30%3A00Z&end=2026-12-12T11%3A34%3A00Z&granularity=60
+S09,RobinScan per-transaction balances and account history,https://robin.etherscan.io/address/0xac9c2099a6a3b223b32a9392af6fa7c60d130c9e
+S10,EIP-7702 specification and authorization record,https://eips.ethereum.org/EIPS/eip-7702
+S11,Review calculations and pinned checkpoints (included in external evidence),

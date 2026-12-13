@@ -1,0 +1,14 @@
+id,address,role
+A,0xac9c2099a6a3b223b32a9392af6fa7c60d130c9e,Reporting wallet on Robinhood and Base
+C,0xfa2fb9d84ce446e90c000138383604d4e174178a,ETH recipient on Robinhood
+D,TYn575FuPi5CTEqz9DtsnvXKgoTNdgf8GY,TRX recipient on Tron
+E,0x5690c7a00ce97081e5652b5b4785f957694172fd,USDC recipient on Base
+F,0xb86c5dca3c0196b6fb416a10ffe8b1e0adde66ad,Historical EVM source wallet
+Router,0x6e2a35a7ad683cf634d91492d73bb7ff774c6919,Swap router
+USDG,0x5fc5360d0400a0fd4f2af552add042d716f1d168,USDG token contract
+INDEX,0x56910d4409f3a0c78c64dd8d0545ff0705389870,The Index token contract
+USDC,0x833589fcd6edb6e08f4c7c32d4f71b54bda02913,Base USDC token contract
+WETH,0x0bd7d308f8e1639fab988df18a8011f41eacad73,Robinhood wrapped ETH contract
+Bridge-RH-1,0x8d541f1a680f9231bb5cb6784595cd9d3285b182,Source-chain Bitget bridge account
+Relay,0xfc2175ab34a20c541621f304b84fc776bd3aae83,Observed service relay
+Spender,0x42170295f1173c9e5874ea9d00c6d137e1a4f53d,Approved spender
